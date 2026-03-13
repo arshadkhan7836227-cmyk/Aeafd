@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<title>Cricket Scoreboard</title>
+
+<style>
+
+body{background.transparent.color wh
+
+ite,font-family: Arial)
+
+box(background:#111;padding
+
+20px,width:500px)
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>BAN vs PAK</h2>
+
+<p>Bangladesh: 120/3 (15.2)</p>
+
+<p>Pakistan: Yet to bat</p>
+
+</div>
+
+</body>
+
+</html>
